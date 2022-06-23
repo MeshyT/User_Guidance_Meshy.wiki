@@ -1,4 +1,4 @@
-# How to open .RAR file 
+# How to open .RAR files
 RAR supports error recovery and multi-volume archives making it much easier to transfer and download complex networks of files and folders
 
 ## Option no. 1
